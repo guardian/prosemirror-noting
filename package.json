@@ -59,6 +59,10 @@
     "prosemirror-view": "^1.14.7",
     "uuid": "^3.1.0"
   },
+  "resolutions": {
+    "picomatch": "2.3.2",
+    "@parcel/watcher/picomatch": "4.0.4"
+  },
   "jest": {
     "testURL": "http://localhost/",
     "moduleNameMapper": {
