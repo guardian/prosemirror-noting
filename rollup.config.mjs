@@ -1,6 +1,5 @@
 import resolve from "@rollup/plugin-node-resolve";
 import commonjs from "@rollup/plugin-commonjs";
-import { eslint } from "rollup-plugin-eslint";
 import scss from "rollup-plugin-scss";
 import { babel } from "@rollup/plugin-babel";
 import dts from "rollup-plugin-dts";
@@ -15,9 +14,6 @@ export default [
     plugins: [
       scss({
         output: "dist/noting.css",
-      }),
-      eslint({
-        exclude: ["node_modules/**"],
       }),
       [babel({ babelHelpers: "bundled" })],
     ],
@@ -39,9 +35,6 @@ export default [
     plugins: [
       scss({
         output: "pages/dist/styles.css",
-      }),
-      eslint({
-        exclude: ["node_modules/**"],
       }),
       resolve({ browser: true }),
       commonjs(),
