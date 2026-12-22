@@ -45,7 +45,7 @@
     "prosemirror-menu": "^1.0.1",
     "prosemirror-model": "^1.26.0",
     "prosemirror-schema-basic": "^1.0.0",
-    "prosemirror-test-builder": "^1.0.0",
+    "prosemirror-test-builder": "^1.1.1",
     "prosemirror-transform": "^1.13.0",
     "rollup": "3.29.5",
     "rollup-plugin-dts": "6.1.1",
@@ -61,7 +61,8 @@
   },
   "resolutions": {
     "picomatch": "2.3.2",
-    "@parcel/watcher/picomatch": "4.0.4"
+    "@parcel/watcher/picomatch": "4.0.4",
+    "prosemirror-model": "^1.26.0"
   },
   "jest": {
     "testURL": "http://localhost/",
