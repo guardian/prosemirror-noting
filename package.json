@@ -16,7 +16,8 @@
     "build": "tsc && rollup -c",
     "watch": "rollup -c -w",
     "lint": "eslint \"src/js/**\"",
-    "format": "prettier --write '.'",
+    "prettier:fix": "prettier --write '.'",
+    "prettier:check": "prettier . --check --cache",
     "publish-pages": "git subtree push --prefix pages/dist origin gh-pages"
   },
   "devDependencies": {
